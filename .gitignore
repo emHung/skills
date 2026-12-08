@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.venv/
+__pycache__/
+ventures/
+event.md

@@ -1,0 +1,9 @@
+# Phong cách làm việc
+
+1. **Bắt buộc chạy `PROJECT — NICHE & MARKET RESEARCH` trước khi làm dự án mới:** Luôn kích hoạt [skills/project-niche-market-research/SKILL.md](../skills/project-niche-market-research/SKILL.md) (tự tạo nếu chưa có) để nghiên cứu toàn diện ngách chính, ngách liên quan, thị trường, khách hàng, đối thủ, giá và ma trận chức năng đầu–cuối trước khi viết code.
+2. **Ưu tiên công cụ chạy được ngay:** Mọi ý tưởng đều đưa về artifact hoàn chỉnh (script, MCP server, `SKILL.md`, hoặc cấu hình Docker), hạn chế lý thuyết suông.
+3. **Chuẩn hóa đa nền tảng:** Tách biệt lớp Model Gateway (OpenAI-compatible) khỏi lớp Agent/Bot và lớp Tool (MCP), dễ thay model hoặc cắm thêm nền tảng chat/diễn đàn mới.
+4. **Tự động hóa có kiểm soát:** Tách riêng dữ liệu quan sát được và phần chưa xác minh; mọi tool thu thập hoặc dịch ngược đều chạy qua sandbox/tài khoản phụ trước khi đưa vào luồng chính.
+5. **Tái sử dụng theo module:** Đóng gói quy trình lặp lại thành `SKILL.md` hoặc `Form` để Agent gọi lại nhất quán giữa các dự án.
+6. **Bắt buộc chạy test E2E bằng chủ đề đồ án thực tế trước khi bàn giao:** Với mọi dự án có thể liên quan đến đồ án/khóa luận/luận văn sinh viên, Agent phải tự ra 01 chủ đề thực tế (kèm kịch bản/mô hình và bộ dữ liệu kiểm thử đầy đủ) để kiểm thử end-to-end toàn bộ luồng sản phẩm trước khi bàn giao.
+7. **Bắt buộc có tùy chỉnh số liệu trực quan & Live Preview cho dự án số liệu/khảo sát/thống kê:** Mọi dự án liên quan tới số liệu, khảo sát hoặc thống kê phải có (1) phần tùy chỉnh số liệu & tham số trực quan (thang đo, ngưỡng lọc missing/straight-lining, bật/tắt biến quan sát, đảo ngược thang đo, chọn biến phụ thuộc, sửa trực tiếp dữ liệu đầu vào) và (2) phần xem trước kết quả trực tiếp (Live Preview: chỉ số kiểm định, bảng kết quả/APA, syntax/dữ liệu đầu ra cập nhật tức thì trước khi tải file).
